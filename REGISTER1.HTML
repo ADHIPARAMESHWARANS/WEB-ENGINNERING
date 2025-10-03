@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circuits of Hope – Connecting Tech to Humanity</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background: linear-gradient(to right, #1abc9c, #16a085);
+      color: white;
+      text-align: center;
+      padding: 30px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .form-box {
+      background-color: #ffffff;
+      border: 2px solid #1abc9c;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 40px auto;
+      width: 400px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-box h2 {
+      text-align: center;
+      color: #1abc9c;
+      margin-bottom: 20px;
+    }
+
+    .form-box label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .form-box input, .form-box select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-box input[type="submit"] {
+      background-color: #1abc9c;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .form-box input[type="submit"]:hover {
+      background-color: #16a085;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Circuits of Hope – Connecting Tech to Humanity</div>
+
+  <div class="form-box">
+    <h2>Online Registration Form</h2>
+    <form onsubmit="return validateForm();">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone">
+
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender">
+        <option value="">--Select--</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="course">Choose Your Track</label>
+      <select id="course" name="course">
+        <option value="">--Select--</option>
+        <option value="microplastic">Microplastic Detection</option>
+        <option value="waste">Smart Waste Segregation</option>
+        <option value="chatbot">Tamil Chatbot</option>
+      </select>
+
+      <input type="submit" value="Register">
+    </form>
+  </div>
+
+  <script>
+    function validateForm() {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const gender = document.getElementById("gender").value;
+      const course = document.getElementById("course").value;
+
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      const phonePattern = /^[0-9]{10}$/;
+
+      if (!name || !email || !phone || !gender || !course) {
+        alert("Please fill all fields.");
+        return false;
+      }
+
+      if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return false;
+      }
+
+      if (!phonePattern.test(phone)) {
+        alert("Phone number must be 10 digits.");
+        return false;
+      }
+
+      alert("🎉 You are registered successfully!");
+      return true;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circuits of Hope – Connecting Tech to Humanity</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background: linear-gradient(to right, #1abc9c, #16a085);
+      color: white;
+      text-align: center;
+      padding: 30px;
+      font-size: 32px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .form-box {
+      background-color: #ffffff;
+      border: 2px solid #1abc9c;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 40px auto;
+      width: 400px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-box h2 {
+      text-align: center;
+      color: #1abc9c;
+      margin-bottom: 20px;
+    }
+
+    .form-box label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .form-box input, .form-box select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-box input[type="submit"] {
+      background-color: #1abc9c;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .form-box input[type="submit"]:hover {
+      background-color: #16a085;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Circuits of Hope – Connecting Tech to Humanity</div>
+
+  <div class="form-box">
+    <h2>Online Registration Form</h2>
+    <form onsubmit="showMessage(); return false;">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender" required>
+        <option value="">--Select--</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="course">Choose Your Track</label>
+      <select id="course" name="course" required>
+        <option value="">--Select--</option>
+        <option value="microplastic">Microplastic Detection</option>
+        <option value="waste">Smart Waste Segregation</option>
+        <option value="chatbot">Tamil Chatbot</option>
+      </select>
+
+      <input type="submit" value="Register">
+    </form>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("🎉 You are registered! நன்றி ADHI!");
+    }
+  </script>
+
+</body>
+</html>
